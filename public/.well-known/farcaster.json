@@ -1,0 +1,30 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "JackpotGacha",
+    "homeUrl": "https://jackpotgacha.vercel.app",
+    "iconUrl": "https://jackpotgacha.vercel.app/icon.svg",
+    "splashImageUrl": "https://jackpotgacha.vercel.app/icon.svg",
+    "splashBackgroundColor": "#0f172a",
+    "requiredChains": [
+      "eip155:8453"
+    ],
+    "requiredCapabilities": [
+      "actions.ready",
+      "actions.composeCast",
+      "wallet.getEthereumProvider"
+    ],
+    "description": "Social raffle on Base: $0.10 tickets, top-5 jackpot, random 85% refunds.",
+    "ogTitle": "JackpotGacha - Base Raffle Game",
+    "ogDescription": "Buy $0.10 tickets, win big jackpots, get 85% refunds. Play the fairest raffle on Base!",
+    "ogImageUrl": "https://jackpotgacha.vercel.app/og-image.png",
+    "primaryCategory": "games",
+    "tags": [
+      "base",
+      "raffle",
+      "gacha",
+      "crypto",
+      "web3"
+    ]
+  }
+}
